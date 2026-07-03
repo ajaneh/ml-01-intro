@@ -333,3 +333,1091 @@ dtype: int64
 2026-07-03 11:48:36 | INFO | ML | shell=powershell
 2026-07-03 11:48:36 | INFO | ML | cwd=.
 2026-07-03 11:48:36 | INFO | ML | github_actions=False
+2026-07-03 11:57:40 | INFO | M01 | === RUN START ===
+2026-07-03 11:57:40 | INFO | M01 | project=M01
+2026-07-03 11:57:40 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 11:57:40 | INFO | M01 | python=3.14.0
+2026-07-03 11:57:40 | INFO | M01 | os=Windows 11
+2026-07-03 11:57:40 | INFO | M01 | shell=powershell
+2026-07-03 11:57:40 | INFO | M01 | cwd=notebooks
+2026-07-03 11:57:40 | INFO | M01 | github_actions=False
+2026-07-03 11:57:40 | INFO | M01 | Confirming installation:
+2026-07-03 11:57:40 | INFO | M01 |   python:       3.14.0
+2026-07-03 11:57:40 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 11:57:40 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 11:57:40 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 11:57:40 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 11:57:40 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 11:57:41 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 11:57:41 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 11:57:41 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 11:57:41 | INFO | M01 | Instances (rows): 274
+2026-07-03 11:57:41 | INFO | M01 | Columns:          4
+2026-07-03 11:57:41 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 11:57:41 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 11:57:41 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 11:57:41 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 11:57:41 | DEBUG | M01 | First rows:
+2026-07-03 11:57:41 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 11:57:41 | WARNING | M01 | CANDIDATE_TARGET 'flipper_length_mm' is not a column.
+2026-07-03 11:57:41 | WARNING | M01 | Available columns: ['Year', 'Country', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 11:57:41 | INFO | M01 | Chosen target (y): flipper_length_mm
+2026-07-03 11:58:17 | INFO | M01 | === RUN START ===
+2026-07-03 11:58:17 | INFO | M01 | project=M01
+2026-07-03 11:58:17 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 11:58:17 | INFO | M01 | python=3.14.0
+2026-07-03 11:58:17 | INFO | M01 | os=Windows 11
+2026-07-03 11:58:17 | INFO | M01 | shell=powershell
+2026-07-03 11:58:17 | INFO | M01 | cwd=notebooks
+2026-07-03 11:58:17 | INFO | M01 | github_actions=False
+2026-07-03 11:58:17 | INFO | M01 | Confirming installation:
+2026-07-03 11:58:17 | INFO | M01 |   python:       3.14.0
+2026-07-03 11:58:17 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 11:58:17 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 11:58:17 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 11:58:17 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 11:58:17 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 11:58:18 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 11:58:18 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 11:58:18 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 11:58:18 | INFO | M01 | Instances (rows): 274
+2026-07-03 11:58:18 | INFO | M01 | Columns:          4
+2026-07-03 11:58:18 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 11:58:18 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 11:58:18 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 11:58:18 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 11:58:18 | DEBUG | M01 | First rows:
+2026-07-03 11:58:18 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 11:58:18 | WARNING | M01 | CANDIDATE_TARGET 'life_expectancy' is not a column.
+2026-07-03 11:58:18 | WARNING | M01 | Available columns: ['Year', 'Country', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 11:58:18 | INFO | M01 | Chosen target (y): life_expectancy
+2026-07-03 11:58:34 | INFO | M01 | === RUN START ===
+2026-07-03 11:58:34 | INFO | M01 | project=M01
+2026-07-03 11:58:34 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 11:58:34 | INFO | M01 | python=3.14.0
+2026-07-03 11:58:34 | INFO | M01 | os=Windows 11
+2026-07-03 11:58:34 | INFO | M01 | shell=powershell
+2026-07-03 11:58:34 | INFO | M01 | cwd=notebooks
+2026-07-03 11:58:34 | INFO | M01 | github_actions=False
+2026-07-03 11:58:34 | INFO | M01 | Confirming installation:
+2026-07-03 11:58:34 | INFO | M01 |   python:       3.14.0
+2026-07-03 11:58:34 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 11:58:34 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 11:58:34 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 11:58:34 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 11:58:34 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 11:58:34 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 11:58:34 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 11:58:34 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 11:58:35 | INFO | M01 | Instances (rows): 274
+2026-07-03 11:58:35 | INFO | M01 | Columns:          4
+2026-07-03 11:58:35 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 11:58:35 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 11:58:35 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 11:58:35 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 11:58:35 | DEBUG | M01 | First rows:
+2026-07-03 11:58:35 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 11:58:35 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 11:58:35 | INFO | M01 | Target is numeric? True
+2026-07-03 11:58:35 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 11:58:35 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 11:58:35 | INFO | M01 | ========================
+2026-07-03 11:58:35 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 11:58:35 | INFO | M01 | ========================
+2026-07-03 11:58:35 | INFO | M01 | Dataset:           healthexp
+2026-07-03 11:58:35 | INFO | M01 | Instances:         274
+2026-07-03 11:58:35 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 11:58:35 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 11:58:35 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 11:58:35 | INFO | M01 | ========================
+2026-07-03 12:05:40 | INFO | M01 | === RUN START ===
+2026-07-03 12:05:40 | INFO | M01 | project=M01
+2026-07-03 12:05:40 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:05:40 | INFO | M01 | python=3.14.0
+2026-07-03 12:05:40 | INFO | M01 | os=Windows 11
+2026-07-03 12:05:40 | INFO | M01 | shell=powershell
+2026-07-03 12:05:40 | INFO | M01 | cwd=notebooks
+2026-07-03 12:05:40 | INFO | M01 | github_actions=False
+2026-07-03 12:05:40 | INFO | M01 | Confirming installation:
+2026-07-03 12:05:40 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:05:40 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:05:40 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:05:40 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:05:40 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:05:40 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:05:40 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:05:40 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:05:40 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:05:40 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:05:40 | INFO | M01 | Columns:          4
+2026-07-03 12:05:40 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:05:40 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:05:40 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:05:40 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:05:40 | DEBUG | M01 | First rows:
+2026-07-03 12:05:40 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:05:40 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:05:40 | INFO | M01 | Target is numeric? True
+2026-07-03 12:05:40 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:05:40 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:05:40 | INFO | M01 | ========================
+2026-07-03 12:05:40 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:05:40 | INFO | M01 | ========================
+2026-07-03 12:05:40 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:05:40 | INFO | M01 | Instances:         274
+2026-07-03 12:05:40 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:05:40 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:05:40 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:05:40 | INFO | M01 | ========================
+2026-07-03 12:06:16 | INFO | M01 | === RUN START ===
+2026-07-03 12:06:16 | INFO | M01 | project=M01
+2026-07-03 12:06:16 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:06:16 | INFO | M01 | python=3.14.0
+2026-07-03 12:06:16 | INFO | M01 | os=Windows 11
+2026-07-03 12:06:16 | INFO | M01 | shell=powershell
+2026-07-03 12:06:16 | INFO | M01 | cwd=notebooks
+2026-07-03 12:06:16 | INFO | M01 | github_actions=False
+2026-07-03 12:06:16 | INFO | M01 | Confirming installation:
+2026-07-03 12:06:16 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:06:16 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:06:16 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:06:16 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:06:16 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:06:16 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:06:16 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:06:16 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:06:16 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:06:16 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:06:16 | INFO | M01 | Columns:          4
+2026-07-03 12:06:16 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:06:16 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:06:16 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:06:16 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:06:16 | DEBUG | M01 | First rows:
+2026-07-03 12:06:16 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:06:17 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:06:17 | INFO | M01 | Target is numeric? True
+2026-07-03 12:06:17 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:06:17 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:06:17 | INFO | M01 | ========================
+2026-07-03 12:06:17 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:06:17 | INFO | M01 | ========================
+2026-07-03 12:06:17 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:06:17 | INFO | M01 | Instances:         274
+2026-07-03 12:06:17 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:06:17 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:06:17 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:06:17 | INFO | M01 | ========================
+2026-07-03 12:07:21 | INFO | M01 | === RUN START ===
+2026-07-03 12:07:21 | INFO | M01 | project=M01
+2026-07-03 12:07:21 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:07:21 | INFO | M01 | python=3.14.0
+2026-07-03 12:07:21 | INFO | M01 | os=Windows 11
+2026-07-03 12:07:21 | INFO | M01 | shell=powershell
+2026-07-03 12:07:21 | INFO | M01 | cwd=notebooks
+2026-07-03 12:07:21 | INFO | M01 | github_actions=False
+2026-07-03 12:07:21 | INFO | M01 | Confirming installation:
+2026-07-03 12:07:21 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:07:21 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:07:21 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:07:21 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:07:21 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:07:21 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:07:21 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:07:21 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:07:21 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:07:21 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:07:21 | INFO | M01 | Columns:          4
+2026-07-03 12:07:21 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:07:21 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:07:21 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:07:21 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:07:21 | DEBUG | M01 | First rows:
+2026-07-03 12:07:21 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:07:21 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:07:21 | INFO | M01 | Target is numeric? True
+2026-07-03 12:07:21 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:07:21 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:07:21 | INFO | M01 | ========================
+2026-07-03 12:07:21 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:07:21 | INFO | M01 | ========================
+2026-07-03 12:07:21 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:07:21 | INFO | M01 | Instances:         274
+2026-07-03 12:07:21 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:07:21 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:07:21 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:07:21 | INFO | M01 | ========================
+2026-07-03 12:08:33 | INFO | M01 | === RUN START ===
+2026-07-03 12:08:33 | INFO | M01 | project=M01
+2026-07-03 12:08:33 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:08:33 | INFO | M01 | python=3.14.0
+2026-07-03 12:08:33 | INFO | M01 | os=Windows 11
+2026-07-03 12:08:33 | INFO | M01 | shell=powershell
+2026-07-03 12:08:33 | INFO | M01 | cwd=notebooks
+2026-07-03 12:08:33 | INFO | M01 | github_actions=False
+2026-07-03 12:08:33 | INFO | M01 | Confirming installation:
+2026-07-03 12:08:33 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:08:33 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:08:33 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:08:33 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:08:33 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:08:33 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:08:34 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:08:34 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:08:34 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:08:34 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:08:34 | INFO | M01 | Columns:          4
+2026-07-03 12:08:34 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:08:34 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:08:34 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:08:34 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:08:34 | DEBUG | M01 | First rows:
+2026-07-03 12:08:34 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:08:34 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:08:34 | INFO | M01 | Target is numeric? True
+2026-07-03 12:08:34 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:08:34 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:08:34 | INFO | M01 | ========================
+2026-07-03 12:08:34 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:08:34 | INFO | M01 | ========================
+2026-07-03 12:08:34 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:08:34 | INFO | M01 | Instances:         274
+2026-07-03 12:08:34 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:08:34 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:08:34 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:08:34 | INFO | M01 | ========================
+2026-07-03 12:09:04 | INFO | M01 | === RUN START ===
+2026-07-03 12:09:04 | INFO | M01 | project=M01
+2026-07-03 12:09:04 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:09:04 | INFO | M01 | python=3.14.0
+2026-07-03 12:09:04 | INFO | M01 | os=Windows 11
+2026-07-03 12:09:04 | INFO | M01 | shell=powershell
+2026-07-03 12:09:04 | INFO | M01 | cwd=notebooks
+2026-07-03 12:09:04 | INFO | M01 | github_actions=False
+2026-07-03 12:09:04 | INFO | M01 | Confirming installation:
+2026-07-03 12:09:04 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:09:04 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:09:04 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:09:04 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:09:04 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:09:04 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:09:04 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:09:04 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:09:04 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:09:04 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:09:04 | INFO | M01 | Columns:          4
+2026-07-03 12:09:04 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:09:04 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:09:04 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:09:04 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:09:04 | DEBUG | M01 | First rows:
+2026-07-03 12:09:04 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:09:04 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:09:04 | INFO | M01 | Target is numeric? True
+2026-07-03 12:09:04 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:09:04 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:09:04 | INFO | M01 | ========================
+2026-07-03 12:09:04 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:09:04 | INFO | M01 | ========================
+2026-07-03 12:09:04 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:09:04 | INFO | M01 | Instances:         274
+2026-07-03 12:09:04 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:09:04 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:09:04 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:09:04 | INFO | M01 | ========================
+2026-07-03 12:09:36 | INFO | M01 | === RUN START ===
+2026-07-03 12:09:36 | INFO | M01 | project=M01
+2026-07-03 12:09:36 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:09:36 | INFO | M01 | python=3.14.0
+2026-07-03 12:09:36 | INFO | M01 | os=Windows 11
+2026-07-03 12:09:36 | INFO | M01 | shell=powershell
+2026-07-03 12:09:36 | INFO | M01 | cwd=notebooks
+2026-07-03 12:09:36 | INFO | M01 | github_actions=False
+2026-07-03 12:09:36 | INFO | M01 | Confirming installation:
+2026-07-03 12:09:36 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:09:36 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:09:36 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:09:36 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:09:36 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:09:36 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:09:36 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:09:36 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:09:36 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:09:36 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:09:36 | INFO | M01 | Columns:          4
+2026-07-03 12:09:36 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:09:36 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:09:36 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:09:36 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:09:36 | DEBUG | M01 | First rows:
+2026-07-03 12:09:36 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:09:37 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:09:37 | INFO | M01 | Target is numeric? True
+2026-07-03 12:09:37 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:09:37 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:09:37 | INFO | M01 | ========================
+2026-07-03 12:09:37 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:09:37 | INFO | M01 | ========================
+2026-07-03 12:09:37 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:09:37 | INFO | M01 | Instances:         274
+2026-07-03 12:09:37 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:09:37 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:09:37 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:09:37 | INFO | M01 | ========================
+2026-07-03 12:10:37 | INFO | M01 | === RUN START ===
+2026-07-03 12:10:37 | INFO | M01 | project=M01
+2026-07-03 12:10:37 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:10:37 | INFO | M01 | python=3.14.0
+2026-07-03 12:10:37 | INFO | M01 | os=Windows 11
+2026-07-03 12:10:37 | INFO | M01 | shell=powershell
+2026-07-03 12:10:37 | INFO | M01 | cwd=notebooks
+2026-07-03 12:10:37 | INFO | M01 | github_actions=False
+2026-07-03 12:10:37 | INFO | M01 | Confirming installation:
+2026-07-03 12:10:37 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:10:37 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:10:37 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:10:37 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:10:37 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:10:37 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:10:38 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:10:38 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:10:38 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:10:38 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:10:38 | INFO | M01 | Columns:          4
+2026-07-03 12:10:38 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:10:38 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:10:38 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:10:38 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:10:38 | DEBUG | M01 | First rows:
+2026-07-03 12:10:38 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:10:38 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:10:38 | INFO | M01 | Target is numeric? True
+2026-07-03 12:10:38 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:10:38 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:10:38 | INFO | M01 | ========================
+2026-07-03 12:10:38 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:10:38 | INFO | M01 | ========================
+2026-07-03 12:10:38 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:10:38 | INFO | M01 | Instances:         274
+2026-07-03 12:10:38 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:10:38 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:10:38 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:10:38 | INFO | M01 | ========================
+2026-07-03 12:11:27 | INFO | M01 | === RUN START ===
+2026-07-03 12:11:27 | INFO | M01 | project=M01
+2026-07-03 12:11:27 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:11:27 | INFO | M01 | python=3.14.0
+2026-07-03 12:11:27 | INFO | M01 | os=Windows 11
+2026-07-03 12:11:27 | INFO | M01 | shell=powershell
+2026-07-03 12:11:27 | INFO | M01 | cwd=notebooks
+2026-07-03 12:11:27 | INFO | M01 | github_actions=False
+2026-07-03 12:11:27 | INFO | M01 | Confirming installation:
+2026-07-03 12:11:27 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:11:27 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:11:27 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:11:27 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:11:27 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:11:27 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:11:27 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:11:27 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:11:27 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:11:28 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:11:28 | INFO | M01 | Columns:          4
+2026-07-03 12:11:28 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:11:28 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:11:28 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:11:28 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:11:28 | DEBUG | M01 | First rows:
+2026-07-03 12:11:28 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:11:28 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:11:28 | INFO | M01 | Target is numeric? True
+2026-07-03 12:11:28 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:11:28 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:11:28 | INFO | M01 | ========================
+2026-07-03 12:11:28 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:11:28 | INFO | M01 | ========================
+2026-07-03 12:11:28 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:11:28 | INFO | M01 | Instances:         274
+2026-07-03 12:11:28 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:11:28 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:11:28 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:11:28 | INFO | M01 | ========================
+2026-07-03 12:12:49 | INFO | M01 | === RUN START ===
+2026-07-03 12:12:49 | INFO | M01 | project=M01
+2026-07-03 12:12:49 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:12:49 | INFO | M01 | python=3.14.0
+2026-07-03 12:12:49 | INFO | M01 | os=Windows 11
+2026-07-03 12:12:49 | INFO | M01 | shell=powershell
+2026-07-03 12:12:49 | INFO | M01 | cwd=notebooks
+2026-07-03 12:12:49 | INFO | M01 | github_actions=False
+2026-07-03 12:12:49 | INFO | M01 | Confirming installation:
+2026-07-03 12:12:49 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:12:49 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:12:49 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:12:49 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:12:49 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:12:49 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:12:49 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:12:49 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:12:49 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:12:49 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:12:49 | INFO | M01 | Columns:          4
+2026-07-03 12:12:49 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:12:49 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:12:49 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:12:49 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:12:49 | DEBUG | M01 | First rows:
+2026-07-03 12:12:49 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:12:49 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:12:49 | INFO | M01 | Target is numeric? True
+2026-07-03 12:12:49 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:12:49 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:12:49 | INFO | M01 | ========================
+2026-07-03 12:12:50 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:12:50 | INFO | M01 | ========================
+2026-07-03 12:12:50 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:12:50 | INFO | M01 | Instances:         274
+2026-07-03 12:12:50 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:12:50 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:12:50 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:12:50 | INFO | M01 | ========================
+2026-07-03 12:18:09 | INFO | M01 | === RUN START ===
+2026-07-03 12:18:09 | INFO | M01 | project=M01
+2026-07-03 12:18:09 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:18:09 | INFO | M01 | python=3.14.0
+2026-07-03 12:18:09 | INFO | M01 | os=Windows 11
+2026-07-03 12:18:09 | INFO | M01 | shell=powershell
+2026-07-03 12:18:09 | INFO | M01 | cwd=notebooks
+2026-07-03 12:18:09 | INFO | M01 | github_actions=False
+2026-07-03 12:18:09 | INFO | M01 | Confirming installation:
+2026-07-03 12:18:09 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:18:09 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:18:09 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:18:09 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:18:09 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:18:09 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:18:09 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:18:09 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:18:09 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:18:09 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:18:09 | INFO | M01 | Columns:          4
+2026-07-03 12:18:09 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:18:09 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:18:09 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:18:09 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:18:09 | DEBUG | M01 | First rows:
+2026-07-03 12:18:09 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:18:09 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:18:09 | INFO | M01 | Target is numeric? True
+2026-07-03 12:18:09 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:18:09 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:18:09 | INFO | M01 | ========================
+2026-07-03 12:18:09 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:18:09 | INFO | M01 | ========================
+2026-07-03 12:18:09 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:18:09 | INFO | M01 | Instances:         274
+2026-07-03 12:18:09 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:18:09 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:18:09 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:18:09 | INFO | M01 | ========================
+2026-07-03 12:18:22 | INFO | M01 | === RUN START ===
+2026-07-03 12:18:22 | INFO | M01 | project=M01
+2026-07-03 12:18:22 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:18:22 | INFO | M01 | python=3.14.0
+2026-07-03 12:18:22 | INFO | M01 | os=Windows 11
+2026-07-03 12:18:22 | INFO | M01 | shell=powershell
+2026-07-03 12:18:22 | INFO | M01 | cwd=notebooks
+2026-07-03 12:18:22 | INFO | M01 | github_actions=False
+2026-07-03 12:18:22 | INFO | M01 | Confirming installation:
+2026-07-03 12:18:22 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:18:22 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:18:22 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:18:22 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:18:22 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:18:22 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:18:22 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:18:22 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:18:22 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:18:22 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:18:22 | INFO | M01 | Columns:          4
+2026-07-03 12:18:22 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:18:22 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:18:22 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:18:22 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:18:22 | DEBUG | M01 | First rows:
+2026-07-03 12:18:22 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:18:23 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:18:23 | INFO | M01 | Target is numeric? True
+2026-07-03 12:18:23 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:18:23 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:18:23 | INFO | M01 | ========================
+2026-07-03 12:18:23 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:18:23 | INFO | M01 | ========================
+2026-07-03 12:18:23 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:18:23 | INFO | M01 | Instances:         274
+2026-07-03 12:18:23 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:18:23 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:18:23 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:18:23 | INFO | M01 | ========================
+2026-07-03 12:18:37 | INFO | M01 | === RUN START ===
+2026-07-03 12:18:37 | INFO | M01 | project=M01
+2026-07-03 12:18:37 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:18:37 | INFO | M01 | python=3.14.0
+2026-07-03 12:18:37 | INFO | M01 | os=Windows 11
+2026-07-03 12:18:37 | INFO | M01 | shell=powershell
+2026-07-03 12:18:37 | INFO | M01 | cwd=notebooks
+2026-07-03 12:18:37 | INFO | M01 | github_actions=False
+2026-07-03 12:18:37 | INFO | M01 | Confirming installation:
+2026-07-03 12:18:37 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:18:37 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:18:37 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:18:37 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:18:37 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:18:37 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:18:37 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:18:37 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:18:37 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:18:37 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:18:37 | INFO | M01 | Columns:          4
+2026-07-03 12:18:37 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:18:37 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:18:37 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:18:37 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:18:37 | DEBUG | M01 | First rows:
+2026-07-03 12:18:37 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:18:38 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:18:38 | INFO | M01 | Target is numeric? True
+2026-07-03 12:18:38 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:18:38 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:18:38 | INFO | M01 | ========================
+2026-07-03 12:18:38 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:18:38 | INFO | M01 | ========================
+2026-07-03 12:18:38 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:18:38 | INFO | M01 | Instances:         274
+2026-07-03 12:18:38 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:18:38 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:18:38 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:18:38 | INFO | M01 | ========================
+2026-07-03 12:25:11 | INFO | M01 | === RUN START ===
+2026-07-03 12:25:11 | INFO | M01 | project=M01
+2026-07-03 12:25:11 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:25:11 | INFO | M01 | python=3.14.0
+2026-07-03 12:25:11 | INFO | M01 | os=Windows 11
+2026-07-03 12:25:11 | INFO | M01 | shell=powershell
+2026-07-03 12:25:11 | INFO | M01 | cwd=notebooks
+2026-07-03 12:25:11 | INFO | M01 | github_actions=False
+2026-07-03 12:25:11 | INFO | M01 | Confirming installation:
+2026-07-03 12:25:11 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:25:11 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:25:11 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:25:11 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:25:11 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:25:11 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:25:11 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:25:11 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:25:11 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:25:11 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:25:11 | INFO | M01 | Columns:          4
+2026-07-03 12:25:11 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:25:11 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:25:11 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:25:11 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:25:11 | DEBUG | M01 | First rows:
+2026-07-03 12:25:11 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:25:12 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:25:12 | INFO | M01 | Target is numeric? True
+2026-07-03 12:25:12 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:25:12 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:25:12 | INFO | M01 | ========================
+2026-07-03 12:25:12 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:25:12 | INFO | M01 | ========================
+2026-07-03 12:25:12 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:25:12 | INFO | M01 | Instances:         274
+2026-07-03 12:25:12 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:25:12 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:25:12 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:25:12 | INFO | M01 | ========================
+2026-07-03 12:26:14 | INFO | M01 | === RUN START ===
+2026-07-03 12:26:14 | INFO | M01 | project=M01
+2026-07-03 12:26:14 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:26:14 | INFO | M01 | python=3.14.0
+2026-07-03 12:26:14 | INFO | M01 | os=Windows 11
+2026-07-03 12:26:14 | INFO | M01 | shell=powershell
+2026-07-03 12:26:14 | INFO | M01 | cwd=notebooks
+2026-07-03 12:26:14 | INFO | M01 | github_actions=False
+2026-07-03 12:26:14 | INFO | M01 | Confirming installation:
+2026-07-03 12:26:14 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:26:14 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:26:14 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:26:14 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:26:14 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:26:14 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:26:14 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:26:14 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:26:14 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:26:14 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:26:14 | INFO | M01 | Columns:          4
+2026-07-03 12:26:14 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:26:14 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:26:14 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:26:14 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:26:14 | DEBUG | M01 | First rows:
+2026-07-03 12:26:14 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:26:14 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:26:14 | INFO | M01 | Target is numeric? True
+2026-07-03 12:26:14 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:26:14 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:26:14 | INFO | M01 | ========================
+2026-07-03 12:26:14 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:26:14 | INFO | M01 | ========================
+2026-07-03 12:26:14 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:26:14 | INFO | M01 | Instances:         274
+2026-07-03 12:26:14 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:26:14 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:26:14 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:26:14 | INFO | M01 | ========================
+2026-07-03 12:26:34 | INFO | M01 | === RUN START ===
+2026-07-03 12:26:34 | INFO | M01 | project=M01
+2026-07-03 12:26:34 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:26:34 | INFO | M01 | python=3.14.0
+2026-07-03 12:26:34 | INFO | M01 | os=Windows 11
+2026-07-03 12:26:34 | INFO | M01 | shell=powershell
+2026-07-03 12:26:34 | INFO | M01 | cwd=notebooks
+2026-07-03 12:26:34 | INFO | M01 | github_actions=False
+2026-07-03 12:26:34 | INFO | M01 | Confirming installation:
+2026-07-03 12:26:34 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:26:34 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:26:34 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:26:34 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:26:34 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:26:34 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:26:34 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:26:34 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:26:34 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:26:34 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:26:34 | INFO | M01 | Columns:          4
+2026-07-03 12:26:34 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:26:34 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:26:34 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:26:34 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:26:34 | DEBUG | M01 | First rows:
+2026-07-03 12:26:34 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:26:35 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:26:35 | INFO | M01 | Target is numeric? True
+2026-07-03 12:26:35 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:26:35 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:26:35 | INFO | M01 | ========================
+2026-07-03 12:26:35 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:26:35 | INFO | M01 | ========================
+2026-07-03 12:26:35 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:26:35 | INFO | M01 | Instances:         274
+2026-07-03 12:26:35 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:26:35 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:26:35 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:26:35 | INFO | M01 | ========================
+2026-07-03 12:28:34 | INFO | M01 | === RUN START ===
+2026-07-03 12:28:34 | INFO | M01 | project=M01
+2026-07-03 12:28:34 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:28:34 | INFO | M01 | python=3.14.0
+2026-07-03 12:28:34 | INFO | M01 | os=Windows 11
+2026-07-03 12:28:34 | INFO | M01 | shell=powershell
+2026-07-03 12:28:34 | INFO | M01 | cwd=notebooks
+2026-07-03 12:28:34 | INFO | M01 | github_actions=False
+2026-07-03 12:28:34 | INFO | M01 | Confirming installation:
+2026-07-03 12:28:34 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:28:34 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:28:34 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:28:34 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:28:34 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:28:34 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:28:34 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:28:34 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:28:34 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:28:34 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:28:34 | INFO | M01 | Columns:          4
+2026-07-03 12:28:34 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:28:34 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:28:34 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:28:34 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:28:34 | DEBUG | M01 | First rows:
+2026-07-03 12:28:34 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:28:35 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:28:35 | INFO | M01 | Target is numeric? True
+2026-07-03 12:28:35 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:28:35 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:28:35 | INFO | M01 | ========================
+2026-07-03 12:28:35 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:28:35 | INFO | M01 | ========================
+2026-07-03 12:28:35 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:28:35 | INFO | M01 | Instances:         274
+2026-07-03 12:28:35 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:28:35 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:28:35 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:28:35 | INFO | M01 | ========================
+2026-07-03 12:28:52 | INFO | M01 | === RUN START ===
+2026-07-03 12:28:52 | INFO | M01 | project=M01
+2026-07-03 12:28:52 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:28:52 | INFO | M01 | python=3.14.0
+2026-07-03 12:28:52 | INFO | M01 | os=Windows 11
+2026-07-03 12:28:52 | INFO | M01 | shell=powershell
+2026-07-03 12:28:52 | INFO | M01 | cwd=notebooks
+2026-07-03 12:28:52 | INFO | M01 | github_actions=False
+2026-07-03 12:28:52 | INFO | M01 | Confirming installation:
+2026-07-03 12:28:52 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:28:52 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:28:52 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:28:52 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:28:52 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:28:52 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:28:52 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:28:52 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:28:52 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:28:52 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:28:52 | INFO | M01 | Columns:          4
+2026-07-03 12:28:52 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:28:52 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:28:52 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:28:52 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:28:52 | DEBUG | M01 | First rows:
+2026-07-03 12:28:52 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:28:53 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:28:53 | INFO | M01 | Target is numeric? True
+2026-07-03 12:28:53 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:28:53 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:28:53 | INFO | M01 | ========================
+2026-07-03 12:28:53 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:28:53 | INFO | M01 | ========================
+2026-07-03 12:28:53 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:28:53 | INFO | M01 | Instances:         274
+2026-07-03 12:28:53 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:28:53 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:28:53 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:28:53 | INFO | M01 | ========================
+2026-07-03 12:31:46 | INFO | M01 | === RUN START ===
+2026-07-03 12:31:46 | INFO | M01 | project=M01
+2026-07-03 12:31:46 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:31:46 | INFO | M01 | python=3.14.0
+2026-07-03 12:31:46 | INFO | M01 | os=Windows 11
+2026-07-03 12:31:46 | INFO | M01 | shell=powershell
+2026-07-03 12:31:46 | INFO | M01 | cwd=notebooks
+2026-07-03 12:31:46 | INFO | M01 | github_actions=False
+2026-07-03 12:31:46 | INFO | M01 | Confirming installation:
+2026-07-03 12:31:46 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:31:46 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:31:46 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:31:46 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:31:46 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:31:46 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:31:46 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:31:46 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:31:46 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:31:46 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:31:46 | INFO | M01 | Columns:          4
+2026-07-03 12:31:46 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:31:46 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:31:46 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:31:46 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:31:46 | DEBUG | M01 | First rows:
+2026-07-03 12:31:46 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:31:47 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:31:47 | INFO | M01 | Target is numeric? True
+2026-07-03 12:31:47 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:31:47 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:31:47 | INFO | M01 | ========================
+2026-07-03 12:31:47 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:31:47 | INFO | M01 | ========================
+2026-07-03 12:31:47 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:31:47 | INFO | M01 | Instances:         274
+2026-07-03 12:31:47 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:31:47 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:31:47 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:31:47 | INFO | M01 | ========================
+2026-07-03 12:32:19 | INFO | M01 | === RUN START ===
+2026-07-03 12:32:19 | INFO | M01 | project=M01
+2026-07-03 12:32:19 | INFO | M01 | repo_dir=ml-01-intro
+2026-07-03 12:32:19 | INFO | M01 | python=3.14.0
+2026-07-03 12:32:19 | INFO | M01 | os=Windows 11
+2026-07-03 12:32:19 | INFO | M01 | shell=powershell
+2026-07-03 12:32:19 | INFO | M01 | cwd=notebooks
+2026-07-03 12:32:19 | INFO | M01 | github_actions=False
+2026-07-03 12:32:19 | INFO | M01 | Confirming installation:
+2026-07-03 12:32:19 | INFO | M01 |   python:       3.14.0
+2026-07-03 12:32:19 | INFO | M01 |   pandas:       3.0.3
+2026-07-03 12:32:19 | INFO | M01 |   numpy:        2.5.0
+2026-07-03 12:32:19 | INFO | M01 |   scikit-learn: 1.9.0
+2026-07-03 12:32:19 | INFO | M01 |   seaborn:      0.13.2
+2026-07-03 12:32:19 | INFO | M01 |   matplotlib:   3.11.0
+2026-07-03 12:32:19 | INFO | M01 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-03 12:32:19 | INFO | M01 | Loading dataset: healthexp
+2026-07-03 12:32:19 | INFO | M01 | Loaded: 274 rows (instances), 4 columns
+2026-07-03 12:32:19 | INFO | M01 | Instances (rows): 274
+2026-07-03 12:32:19 | INFO | M01 | Columns:          4
+2026-07-03 12:32:19 | INFO | M01 | Numeric columns (regression target / numeric feature): ['Year', 'Spending_USD', 'Life_Expectancy']
+2026-07-03 12:32:19 | INFO | M01 | Categorical columns (classification target / category): ['Country']
+2026-07-03 12:32:19 | INFO | M01 | Missing values by column:
+Year               0
+Country            0
+Spending_USD       0
+Life_Expectancy    0
+dtype: int64
+2026-07-03 12:32:19 | INFO | M01 | Missing values across all columns: 0
+2026-07-03 12:32:19 | DEBUG | M01 | First rows:
+2026-07-03 12:32:19 | DEBUG | M01 | 
+   Year        Country  Spending_USD  Life_Expectancy
+0  1970        Germany       252.311             70.6
+1  1970         France       192.143             72.2
+2  1970  Great Britain       123.993             71.9
+3  1970          Japan       150.437             72.0
+4  1970            USA       326.961             70.9
+2026-07-03 12:32:19 | INFO | M01 | Chosen target (y): Life_Expectancy
+2026-07-03 12:32:19 | INFO | M01 | Target is numeric? True
+2026-07-03 12:32:19 | INFO | M01 | Implied problem type: regression (we want to predict a number)
+2026-07-03 12:32:19 | INFO | M01 | Candidate features (X): ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:32:19 | INFO | M01 | ========================
+2026-07-03 12:32:19 | INFO | M01 | SUMMARY OF KEY FACTS
+2026-07-03 12:32:19 | INFO | M01 | ========================
+2026-07-03 12:32:19 | INFO | M01 | Dataset:           healthexp
+2026-07-03 12:32:19 | INFO | M01 | Instances:         274
+2026-07-03 12:32:19 | INFO | M01 | Candidate target:  Life_Expectancy
+2026-07-03 12:32:19 | INFO | M01 | Problem type:      regression (we want to predict a number)
+2026-07-03 12:32:19 | INFO | M01 | Candidate features: ['Year', 'Country', 'Spending_USD']
+2026-07-03 12:32:19 | INFO | M01 | ========================
+2026-07-03 12:35:03 | INFO | ML | === RUN START ===
+2026-07-03 12:35:03 | INFO | ML | project=ML
+2026-07-03 12:35:03 | INFO | ML | repo_dir=ml-01-intro
+2026-07-03 12:35:03 | INFO | ML | python=3.14.0
+2026-07-03 12:35:03 | INFO | ML | os=Windows 11
+2026-07-03 12:35:03 | INFO | ML | shell=powershell
+2026-07-03 12:35:03 | INFO | ML | cwd=.
+2026-07-03 12:35:03 | INFO | ML | github_actions=False
