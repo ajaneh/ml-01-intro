@@ -6,6 +6,9 @@
 
 > Professional Python project: characterizing machine learning.
 
+# Project 2
+### [Project 2 README](/notebooks/project02/README.md)
+### [Project 2 Notebook](/notebooks/project02/ml_02_alex.ipynb)
 ## Project Description
 
 This project focuses on learning to find good data problems in a dataset,
