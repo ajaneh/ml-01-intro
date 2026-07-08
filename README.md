@@ -31,8 +31,7 @@ May be better characterized as a category / discrete variable.
 
 Links:
 
-- [ml_01_case.ipynb](notebooks/ml_01_case.ipynb)
-# Check Out My Notebook! [Notebook](https://github.com/ajaneh/ml-01-intro/blob/main/notebooks/ml_01_alex.ipynb)
+# Check Out My Project 1 Notebook! [Notebook](https://github.com/ajaneh/ml-01-intro/blob/main/notebooks/ml_01_alex.ipynb)
 
 
 ## Command Reference
