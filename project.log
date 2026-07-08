@@ -2088,3 +2088,11 @@ dtype: int64
 2026-07-08 10:32:35 | INFO | ML | shell=powershell
 2026-07-08 10:32:35 | INFO | ML | cwd=.
 2026-07-08 10:32:35 | INFO | ML | github_actions=False
+2026-07-08 10:39:20 | INFO | ML | === RUN START ===
+2026-07-08 10:39:20 | INFO | ML | project=ML
+2026-07-08 10:39:20 | INFO | ML | repo_dir=ml-01-intro
+2026-07-08 10:39:20 | INFO | ML | python=3.14.0
+2026-07-08 10:39:20 | INFO | ML | os=Windows 11
+2026-07-08 10:39:20 | INFO | ML | shell=powershell
+2026-07-08 10:39:20 | INFO | ML | cwd=.
+2026-07-08 10:39:20 | INFO | ML | github_actions=False
