@@ -2096,3 +2096,3392 @@ dtype: int64
 2026-07-08 10:39:20 | INFO | ML | shell=powershell
 2026-07-08 10:39:20 | INFO | ML | cwd=.
 2026-07-08 10:39:20 | INFO | ML | github_actions=False
+2026-07-08 11:10:16 | INFO | M02 | === RUN START ===
+2026-07-08 11:10:16 | INFO | M02 | project=M02
+2026-07-08 11:10:16 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:10:16 | INFO | M02 | python=3.14.0
+2026-07-08 11:10:16 | INFO | M02 | os=Windows 11
+2026-07-08 11:10:16 | INFO | M02 | shell=powershell
+2026-07-08 11:10:16 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:10:16 | INFO | M02 | github_actions=False
+2026-07-08 11:10:16 | INFO | M02 | Confirming installation:
+2026-07-08 11:10:16 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:10:16 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:10:16 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:10:16 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:10:16 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:10:16 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:10:16 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:10:16 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:10:16 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:10:16 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:10:16 | INFO | M02 | Columns:          15
+2026-07-08 11:10:16 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:10:16 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:11:06 | INFO | M02 | === RUN START ===
+2026-07-08 11:11:06 | INFO | M02 | project=M02
+2026-07-08 11:11:06 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:11:06 | INFO | M02 | python=3.14.0
+2026-07-08 11:11:06 | INFO | M02 | os=Windows 11
+2026-07-08 11:11:06 | INFO | M02 | shell=powershell
+2026-07-08 11:11:06 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:11:06 | INFO | M02 | github_actions=False
+2026-07-08 11:11:06 | INFO | M02 | Confirming installation:
+2026-07-08 11:11:06 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:11:06 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:11:06 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:11:06 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:11:06 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:11:06 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:11:06 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:11:06 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:11:06 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:11:06 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:11:06 | INFO | M02 | Columns:          15
+2026-07-08 11:11:06 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:11:06 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:12:36 | INFO | M02 | === RUN START ===
+2026-07-08 11:12:36 | INFO | M02 | project=M02
+2026-07-08 11:12:36 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:12:36 | INFO | M02 | python=3.14.0
+2026-07-08 11:12:36 | INFO | M02 | os=Windows 11
+2026-07-08 11:12:36 | INFO | M02 | shell=powershell
+2026-07-08 11:12:36 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:12:36 | INFO | M02 | github_actions=False
+2026-07-08 11:12:36 | INFO | M02 | Confirming installation:
+2026-07-08 11:12:36 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:12:36 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:12:36 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:12:36 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:12:36 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:12:36 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:12:36 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:12:36 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:12:36 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:12:36 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:12:36 | INFO | M02 | Columns:          15
+2026-07-08 11:12:36 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:12:36 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:14:32 | INFO | M02 | === RUN START ===
+2026-07-08 11:14:32 | INFO | M02 | project=M02
+2026-07-08 11:14:32 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:14:32 | INFO | M02 | python=3.14.0
+2026-07-08 11:14:32 | INFO | M02 | os=Windows 11
+2026-07-08 11:14:32 | INFO | M02 | shell=powershell
+2026-07-08 11:14:32 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:14:32 | INFO | M02 | github_actions=False
+2026-07-08 11:14:32 | INFO | M02 | Confirming installation:
+2026-07-08 11:14:32 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:14:32 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:14:32 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:14:32 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:14:32 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:14:32 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:14:32 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:14:32 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:14:32 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:14:32 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:14:32 | INFO | M02 | Columns:          15
+2026-07-08 11:14:32 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:14:32 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:15:03 | INFO | M02 | === RUN START ===
+2026-07-08 11:15:03 | INFO | M02 | project=M02
+2026-07-08 11:15:03 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:15:03 | INFO | M02 | python=3.14.0
+2026-07-08 11:15:03 | INFO | M02 | os=Windows 11
+2026-07-08 11:15:03 | INFO | M02 | shell=powershell
+2026-07-08 11:15:03 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:15:03 | INFO | M02 | github_actions=False
+2026-07-08 11:15:03 | INFO | M02 | Confirming installation:
+2026-07-08 11:15:03 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:15:03 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:15:03 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:15:03 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:15:03 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:15:03 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:15:03 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:15:03 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:15:03 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:15:03 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:15:03 | INFO | M02 | Columns:          15
+2026-07-08 11:15:03 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:15:03 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:16:02 | INFO | M02 | === RUN START ===
+2026-07-08 11:16:02 | INFO | M02 | project=M02
+2026-07-08 11:16:02 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:16:02 | INFO | M02 | python=3.14.0
+2026-07-08 11:16:02 | INFO | M02 | os=Windows 11
+2026-07-08 11:16:02 | INFO | M02 | shell=powershell
+2026-07-08 11:16:02 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:16:02 | INFO | M02 | github_actions=False
+2026-07-08 11:16:02 | INFO | M02 | Confirming installation:
+2026-07-08 11:16:02 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:16:02 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:16:02 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:16:02 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:16:02 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:16:02 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:16:02 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:16:02 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:16:02 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:16:02 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:16:02 | INFO | M02 | Columns:          15
+2026-07-08 11:16:02 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:16:02 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:20:15 | INFO | M02 | === RUN START ===
+2026-07-08 11:20:15 | INFO | M02 | project=M02
+2026-07-08 11:20:15 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:20:15 | INFO | M02 | python=3.14.0
+2026-07-08 11:20:15 | INFO | M02 | os=Windows 11
+2026-07-08 11:20:15 | INFO | M02 | shell=powershell
+2026-07-08 11:20:15 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:20:15 | INFO | M02 | github_actions=False
+2026-07-08 11:20:15 | INFO | M02 | Confirming installation:
+2026-07-08 11:20:15 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:20:15 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:20:15 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:20:15 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:20:15 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:20:15 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:20:15 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:20:15 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:20:15 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:20:15 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:20:15 | INFO | M02 | Columns:          15
+2026-07-08 11:20:15 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:20:15 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:20:18 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:20:18 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:22:33 | INFO | M02 | === RUN START ===
+2026-07-08 11:22:33 | INFO | M02 | project=M02
+2026-07-08 11:22:33 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:22:33 | INFO | M02 | python=3.14.0
+2026-07-08 11:22:33 | INFO | M02 | os=Windows 11
+2026-07-08 11:22:33 | INFO | M02 | shell=powershell
+2026-07-08 11:22:33 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:22:33 | INFO | M02 | github_actions=False
+2026-07-08 11:22:33 | INFO | M02 | Confirming installation:
+2026-07-08 11:22:33 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:22:33 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:22:33 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:22:33 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:22:33 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:22:33 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:22:33 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:22:33 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:22:33 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:22:33 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:22:33 | INFO | M02 | Columns:          15
+2026-07-08 11:22:33 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:22:33 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:22:35 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:22:35 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:22:59 | INFO | M02 | === RUN START ===
+2026-07-08 11:22:59 | INFO | M02 | project=M02
+2026-07-08 11:22:59 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:22:59 | INFO | M02 | python=3.14.0
+2026-07-08 11:22:59 | INFO | M02 | os=Windows 11
+2026-07-08 11:22:59 | INFO | M02 | shell=powershell
+2026-07-08 11:22:59 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:22:59 | INFO | M02 | github_actions=False
+2026-07-08 11:22:59 | INFO | M02 | Confirming installation:
+2026-07-08 11:22:59 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:22:59 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:22:59 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:22:59 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:22:59 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:22:59 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:22:59 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:22:59 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:22:59 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:22:59 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:22:59 | INFO | M02 | Columns:          15
+2026-07-08 11:22:59 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:22:59 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:23:01 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:23:48 | INFO | M02 | === RUN START ===
+2026-07-08 11:23:48 | INFO | M02 | project=M02
+2026-07-08 11:23:48 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:23:48 | INFO | M02 | python=3.14.0
+2026-07-08 11:23:48 | INFO | M02 | os=Windows 11
+2026-07-08 11:23:48 | INFO | M02 | shell=powershell
+2026-07-08 11:23:48 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:23:48 | INFO | M02 | github_actions=False
+2026-07-08 11:23:48 | INFO | M02 | Confirming installation:
+2026-07-08 11:23:48 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:23:48 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:23:48 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:23:48 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:23:48 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:23:48 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:23:48 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:23:48 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:23:48 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:23:48 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:23:48 | INFO | M02 | Columns:          15
+2026-07-08 11:23:48 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:23:48 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:23:51 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:23:51 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:26:23 | INFO | M02 | === RUN START ===
+2026-07-08 11:26:23 | INFO | M02 | project=M02
+2026-07-08 11:26:23 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:26:23 | INFO | M02 | python=3.14.0
+2026-07-08 11:26:23 | INFO | M02 | os=Windows 11
+2026-07-08 11:26:23 | INFO | M02 | shell=powershell
+2026-07-08 11:26:23 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:26:23 | INFO | M02 | github_actions=False
+2026-07-08 11:26:23 | INFO | M02 | Confirming installation:
+2026-07-08 11:26:23 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:26:23 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:26:23 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:26:23 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:26:23 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:26:23 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:26:23 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:26:23 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:26:23 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:26:23 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:26:23 | INFO | M02 | Columns:          15
+2026-07-08 11:26:23 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:26:23 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:26:25 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:26:25 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:26:25 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:34:59 | INFO | M02 | === RUN START ===
+2026-07-08 11:34:59 | INFO | M02 | project=M02
+2026-07-08 11:34:59 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:34:59 | INFO | M02 | python=3.14.0
+2026-07-08 11:34:59 | INFO | M02 | os=Windows 11
+2026-07-08 11:34:59 | INFO | M02 | shell=powershell
+2026-07-08 11:34:59 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:34:59 | INFO | M02 | github_actions=False
+2026-07-08 11:34:59 | INFO | M02 | Confirming installation:
+2026-07-08 11:34:59 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:34:59 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:34:59 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:34:59 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:34:59 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:34:59 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:34:59 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:34:59 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:34:59 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:34:59 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:34:59 | INFO | M02 | Columns:          15
+2026-07-08 11:34:59 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:34:59 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:35:02 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:35:02 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:35:02 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:36:29 | INFO | M02 | === RUN START ===
+2026-07-08 11:36:29 | INFO | M02 | project=M02
+2026-07-08 11:36:29 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:36:29 | INFO | M02 | python=3.14.0
+2026-07-08 11:36:29 | INFO | M02 | os=Windows 11
+2026-07-08 11:36:29 | INFO | M02 | shell=powershell
+2026-07-08 11:36:29 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:36:29 | INFO | M02 | github_actions=False
+2026-07-08 11:36:29 | INFO | M02 | Confirming installation:
+2026-07-08 11:36:29 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:36:29 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:36:29 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:36:29 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:36:29 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:36:29 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:36:29 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:36:29 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:36:29 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:36:29 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:36:29 | INFO | M02 | Columns:          15
+2026-07-08 11:36:29 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:36:29 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:36:31 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:36:31 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:36:31 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:36:56 | INFO | M02 | === RUN START ===
+2026-07-08 11:36:56 | INFO | M02 | project=M02
+2026-07-08 11:36:56 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:36:56 | INFO | M02 | python=3.14.0
+2026-07-08 11:36:56 | INFO | M02 | os=Windows 11
+2026-07-08 11:36:56 | INFO | M02 | shell=powershell
+2026-07-08 11:36:56 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:36:56 | INFO | M02 | github_actions=False
+2026-07-08 11:36:56 | INFO | M02 | Confirming installation:
+2026-07-08 11:36:56 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:36:56 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:36:56 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:36:56 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:36:56 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:36:56 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:36:56 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:36:56 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:36:56 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:36:56 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:36:56 | INFO | M02 | Columns:          15
+2026-07-08 11:36:56 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:36:56 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:36:58 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:36:58 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:36:58 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:37:54 | INFO | M02 | === RUN START ===
+2026-07-08 11:37:54 | INFO | M02 | project=M02
+2026-07-08 11:37:54 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:37:54 | INFO | M02 | python=3.14.0
+2026-07-08 11:37:54 | INFO | M02 | os=Windows 11
+2026-07-08 11:37:54 | INFO | M02 | shell=powershell
+2026-07-08 11:37:54 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:37:54 | INFO | M02 | github_actions=False
+2026-07-08 11:37:54 | INFO | M02 | Confirming installation:
+2026-07-08 11:37:54 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:37:54 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:37:54 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:37:54 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:37:54 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:37:54 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:37:54 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:37:54 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:37:54 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:37:54 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:37:54 | INFO | M02 | Columns:          15
+2026-07-08 11:37:54 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:37:54 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:37:57 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:37:57 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:37:57 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:38:58 | INFO | M02 | === RUN START ===
+2026-07-08 11:38:58 | INFO | M02 | project=M02
+2026-07-08 11:38:58 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:38:58 | INFO | M02 | python=3.14.0
+2026-07-08 11:38:58 | INFO | M02 | os=Windows 11
+2026-07-08 11:38:58 | INFO | M02 | shell=powershell
+2026-07-08 11:38:58 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:38:58 | INFO | M02 | github_actions=False
+2026-07-08 11:38:58 | INFO | M02 | Confirming installation:
+2026-07-08 11:38:58 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:38:58 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:38:58 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:38:58 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:38:58 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:38:58 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:38:59 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:38:59 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:38:59 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:38:59 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:38:59 | INFO | M02 | Columns:          15
+2026-07-08 11:38:59 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:38:59 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:39:01 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:39:01 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:39:01 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:42:07 | INFO | M02 | === RUN START ===
+2026-07-08 11:42:07 | INFO | M02 | project=M02
+2026-07-08 11:42:07 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:42:07 | INFO | M02 | python=3.14.0
+2026-07-08 11:42:07 | INFO | M02 | os=Windows 11
+2026-07-08 11:42:07 | INFO | M02 | shell=powershell
+2026-07-08 11:42:07 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:42:07 | INFO | M02 | github_actions=False
+2026-07-08 11:42:07 | INFO | M02 | Confirming installation:
+2026-07-08 11:42:07 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:42:07 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:42:07 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:42:07 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:42:07 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:42:07 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:42:07 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:42:07 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:42:07 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:42:07 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:42:07 | INFO | M02 | Columns:          15
+2026-07-08 11:42:07 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:42:07 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:42:09 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:42:09 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:42:09 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:42:18 | INFO | M02 | === RUN START ===
+2026-07-08 11:42:18 | INFO | M02 | project=M02
+2026-07-08 11:42:18 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:42:18 | INFO | M02 | python=3.14.0
+2026-07-08 11:42:18 | INFO | M02 | os=Windows 11
+2026-07-08 11:42:18 | INFO | M02 | shell=powershell
+2026-07-08 11:42:18 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:42:18 | INFO | M02 | github_actions=False
+2026-07-08 11:42:18 | INFO | M02 | Confirming installation:
+2026-07-08 11:42:18 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:42:18 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:42:18 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:42:18 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:42:18 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:42:18 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:42:18 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:42:18 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:42:19 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:42:19 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:42:19 | INFO | M02 | Columns:          15
+2026-07-08 11:42:19 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:42:19 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:42:21 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:42:21 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:42:21 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:45:20 | INFO | M02 | === RUN START ===
+2026-07-08 11:45:20 | INFO | M02 | project=M02
+2026-07-08 11:45:20 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:45:20 | INFO | M02 | python=3.14.0
+2026-07-08 11:45:20 | INFO | M02 | os=Windows 11
+2026-07-08 11:45:20 | INFO | M02 | shell=powershell
+2026-07-08 11:45:20 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:45:20 | INFO | M02 | github_actions=False
+2026-07-08 11:45:20 | INFO | M02 | Confirming installation:
+2026-07-08 11:45:20 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:45:20 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:45:20 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:45:20 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:45:20 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:45:20 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:45:20 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:45:20 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:45:20 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:45:20 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:45:20 | INFO | M02 | Columns:          15
+2026-07-08 11:45:20 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:45:20 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:45:22 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:45:22 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:45:22 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:49:08 | INFO | M02 | === RUN START ===
+2026-07-08 11:49:08 | INFO | M02 | project=M02
+2026-07-08 11:49:08 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:49:08 | INFO | M02 | python=3.14.0
+2026-07-08 11:49:08 | INFO | M02 | os=Windows 11
+2026-07-08 11:49:08 | INFO | M02 | shell=powershell
+2026-07-08 11:49:08 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:49:08 | INFO | M02 | github_actions=False
+2026-07-08 11:49:08 | INFO | M02 | Confirming installation:
+2026-07-08 11:49:08 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:49:08 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:49:08 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:49:08 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:49:08 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:49:08 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:49:08 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:49:08 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:49:08 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:49:08 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:49:08 | INFO | M02 | Columns:          15
+2026-07-08 11:49:08 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:49:08 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:49:11 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:49:11 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:49:11 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:49:20 | INFO | M02 | === RUN START ===
+2026-07-08 11:49:20 | INFO | M02 | project=M02
+2026-07-08 11:49:20 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:49:20 | INFO | M02 | python=3.14.0
+2026-07-08 11:49:20 | INFO | M02 | os=Windows 11
+2026-07-08 11:49:20 | INFO | M02 | shell=powershell
+2026-07-08 11:49:20 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:49:20 | INFO | M02 | github_actions=False
+2026-07-08 11:49:20 | INFO | M02 | Confirming installation:
+2026-07-08 11:49:20 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:49:20 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:49:20 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:49:20 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:49:20 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:49:20 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:49:20 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:49:20 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:49:20 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:49:20 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:49:20 | INFO | M02 | Columns:          15
+2026-07-08 11:49:20 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:49:20 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:49:22 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:49:22 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:49:22 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:49:35 | INFO | M02 | === RUN START ===
+2026-07-08 11:49:35 | INFO | M02 | project=M02
+2026-07-08 11:49:35 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:49:35 | INFO | M02 | python=3.14.0
+2026-07-08 11:49:35 | INFO | M02 | os=Windows 11
+2026-07-08 11:49:35 | INFO | M02 | shell=powershell
+2026-07-08 11:49:35 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:49:35 | INFO | M02 | github_actions=False
+2026-07-08 11:49:35 | INFO | M02 | Confirming installation:
+2026-07-08 11:49:35 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:49:35 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:49:35 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:49:35 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:49:35 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:49:35 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:49:35 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:49:35 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:49:35 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:49:35 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:49:35 | INFO | M02 | Columns:          15
+2026-07-08 11:49:35 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:49:35 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:49:37 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:49:37 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:49:37 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:49:57 | INFO | M02 | === RUN START ===
+2026-07-08 11:49:57 | INFO | M02 | project=M02
+2026-07-08 11:49:57 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:49:57 | INFO | M02 | python=3.14.0
+2026-07-08 11:49:57 | INFO | M02 | os=Windows 11
+2026-07-08 11:49:57 | INFO | M02 | shell=powershell
+2026-07-08 11:49:57 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:49:57 | INFO | M02 | github_actions=False
+2026-07-08 11:49:57 | INFO | M02 | Confirming installation:
+2026-07-08 11:49:57 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:49:57 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:49:57 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:49:57 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:49:57 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:49:57 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:49:57 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:49:57 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:49:57 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:49:57 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:49:57 | INFO | M02 | Columns:          15
+2026-07-08 11:49:57 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:49:57 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:50:00 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:50:00 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:50:00 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:50:28 | INFO | M02 | === RUN START ===
+2026-07-08 11:50:28 | INFO | M02 | project=M02
+2026-07-08 11:50:28 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:50:28 | INFO | M02 | python=3.14.0
+2026-07-08 11:50:28 | INFO | M02 | os=Windows 11
+2026-07-08 11:50:28 | INFO | M02 | shell=powershell
+2026-07-08 11:50:28 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:50:28 | INFO | M02 | github_actions=False
+2026-07-08 11:50:28 | INFO | M02 | Confirming installation:
+2026-07-08 11:50:28 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:50:28 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:50:28 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:50:28 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:50:28 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:50:28 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:50:29 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:50:29 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:50:29 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:50:29 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:50:29 | INFO | M02 | Columns:          15
+2026-07-08 11:50:29 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:50:29 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:50:31 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:50:31 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:50:31 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:50:53 | INFO | M02 | === RUN START ===
+2026-07-08 11:50:53 | INFO | M02 | project=M02
+2026-07-08 11:50:53 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:50:53 | INFO | M02 | python=3.14.0
+2026-07-08 11:50:53 | INFO | M02 | os=Windows 11
+2026-07-08 11:50:53 | INFO | M02 | shell=powershell
+2026-07-08 11:50:53 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:50:53 | INFO | M02 | github_actions=False
+2026-07-08 11:50:53 | INFO | M02 | Confirming installation:
+2026-07-08 11:50:53 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:50:53 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:50:53 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:50:53 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:50:53 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:50:53 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:50:54 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:50:54 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:50:54 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:50:54 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:50:54 | INFO | M02 | Columns:          15
+2026-07-08 11:50:54 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:50:54 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:50:56 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:50:56 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:50:56 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:51:20 | INFO | M02 | === RUN START ===
+2026-07-08 11:51:20 | INFO | M02 | project=M02
+2026-07-08 11:51:20 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:51:20 | INFO | M02 | python=3.14.0
+2026-07-08 11:51:20 | INFO | M02 | os=Windows 11
+2026-07-08 11:51:20 | INFO | M02 | shell=powershell
+2026-07-08 11:51:20 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:51:20 | INFO | M02 | github_actions=False
+2026-07-08 11:51:20 | INFO | M02 | Confirming installation:
+2026-07-08 11:51:20 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:51:20 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:51:20 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:51:20 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:51:20 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:51:20 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:51:20 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:51:20 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:51:20 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:51:20 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:51:20 | INFO | M02 | Columns:          15
+2026-07-08 11:51:20 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:51:20 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:51:23 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:51:23 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:51:23 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:52:52 | INFO | M02 | === RUN START ===
+2026-07-08 11:52:52 | INFO | M02 | project=M02
+2026-07-08 11:52:52 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:52:52 | INFO | M02 | python=3.14.0
+2026-07-08 11:52:52 | INFO | M02 | os=Windows 11
+2026-07-08 11:52:52 | INFO | M02 | shell=powershell
+2026-07-08 11:52:52 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:52:52 | INFO | M02 | github_actions=False
+2026-07-08 11:52:52 | INFO | M02 | Confirming installation:
+2026-07-08 11:52:52 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:52:52 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:52:52 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:52:52 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:52:52 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:52:52 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:52:52 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:52:52 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:52:52 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:52:53 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:52:53 | INFO | M02 | Columns:          15
+2026-07-08 11:52:53 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:52:53 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:52:55 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:52:55 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:52:55 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:53:40 | INFO | M02 | === RUN START ===
+2026-07-08 11:53:40 | INFO | M02 | project=M02
+2026-07-08 11:53:40 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 11:53:40 | INFO | M02 | python=3.14.0
+2026-07-08 11:53:40 | INFO | M02 | os=Windows 11
+2026-07-08 11:53:40 | INFO | M02 | shell=powershell
+2026-07-08 11:53:40 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 11:53:40 | INFO | M02 | github_actions=False
+2026-07-08 11:53:40 | INFO | M02 | Confirming installation:
+2026-07-08 11:53:40 | INFO | M02 |   python:       3.14.0
+2026-07-08 11:53:40 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 11:53:40 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 11:53:40 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 11:53:40 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 11:53:40 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 11:53:40 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 11:53:40 | INFO | M02 | Loading dataset: titanic
+2026-07-08 11:53:41 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 11:53:41 | INFO | M02 | Instances (rows): 891
+2026-07-08 11:53:41 | INFO | M02 | Columns:          15
+2026-07-08 11:53:41 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:53:41 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 11:53:43 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 11:53:43 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 11:53:43 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:00:12 | INFO | M02 | === RUN START ===
+2026-07-08 12:00:12 | INFO | M02 | project=M02
+2026-07-08 12:00:12 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 12:00:12 | INFO | M02 | python=3.14.0
+2026-07-08 12:00:12 | INFO | M02 | os=Windows 11
+2026-07-08 12:00:12 | INFO | M02 | shell=powershell
+2026-07-08 12:00:12 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 12:00:12 | INFO | M02 | github_actions=False
+2026-07-08 12:00:12 | INFO | M02 | Confirming installation:
+2026-07-08 12:00:12 | INFO | M02 |   python:       3.14.0
+2026-07-08 12:00:12 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 12:00:12 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 12:00:12 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 12:00:12 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 12:00:12 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 12:00:12 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 12:00:12 | INFO | M02 | Loading dataset: titanic
+2026-07-08 12:00:12 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 12:00:12 | INFO | M02 | Instances (rows): 891
+2026-07-08 12:00:12 | INFO | M02 | Columns:          15
+2026-07-08 12:00:12 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:00:12 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 12:00:15 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:00:15 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 12:00:15 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:00:17 | INFO | M02 | Mean absolute error: 0.28
+2026-07-08 12:00:17 | INFO | M02 | R-squared: 0.43
+2026-07-08 12:04:46 | INFO | M02 | === RUN START ===
+2026-07-08 12:04:46 | INFO | M02 | project=M02
+2026-07-08 12:04:46 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 12:04:46 | INFO | M02 | python=3.14.0
+2026-07-08 12:04:46 | INFO | M02 | os=Windows 11
+2026-07-08 12:04:46 | INFO | M02 | shell=powershell
+2026-07-08 12:04:46 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 12:04:46 | INFO | M02 | github_actions=False
+2026-07-08 12:04:46 | INFO | M02 | Confirming installation:
+2026-07-08 12:04:46 | INFO | M02 |   python:       3.14.0
+2026-07-08 12:04:46 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 12:04:46 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 12:04:46 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 12:04:46 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 12:04:46 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 12:04:46 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 12:04:46 | INFO | M02 | Loading dataset: titanic
+2026-07-08 12:04:46 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 12:04:46 | INFO | M02 | Instances (rows): 891
+2026-07-08 12:04:46 | INFO | M02 | Columns:          15
+2026-07-08 12:04:46 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:04:46 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 12:04:49 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:04:49 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 12:04:49 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:04:51 | INFO | M02 | Mean absolute error: 0.28
+2026-07-08 12:04:51 | INFO | M02 | R-squared: 0.43
+2026-07-08 12:09:09 | INFO | M02 | === RUN START ===
+2026-07-08 12:09:09 | INFO | M02 | project=M02
+2026-07-08 12:09:09 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 12:09:09 | INFO | M02 | python=3.14.0
+2026-07-08 12:09:09 | INFO | M02 | os=Windows 11
+2026-07-08 12:09:09 | INFO | M02 | shell=powershell
+2026-07-08 12:09:09 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 12:09:09 | INFO | M02 | github_actions=False
+2026-07-08 12:09:09 | INFO | M02 | Confirming installation:
+2026-07-08 12:09:09 | INFO | M02 |   python:       3.14.0
+2026-07-08 12:09:09 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 12:09:09 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 12:09:09 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 12:09:09 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 12:09:09 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 12:09:10 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 12:09:10 | INFO | M02 | Loading dataset: titanic
+2026-07-08 12:09:10 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 12:09:10 | INFO | M02 | Instances (rows): 891
+2026-07-08 12:09:10 | INFO | M02 | Columns:          15
+2026-07-08 12:09:10 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:09:10 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 12:09:12 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:09:12 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 12:09:12 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:09:14 | INFO | M02 | Mean absolute error: 0.28
+2026-07-08 12:09:14 | INFO | M02 | R-squared: 0.43
+2026-07-08 12:10:20 | INFO | M02 | === RUN START ===
+2026-07-08 12:10:20 | INFO | M02 | project=M02
+2026-07-08 12:10:20 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 12:10:20 | INFO | M02 | python=3.14.0
+2026-07-08 12:10:20 | INFO | M02 | os=Windows 11
+2026-07-08 12:10:20 | INFO | M02 | shell=powershell
+2026-07-08 12:10:20 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 12:10:20 | INFO | M02 | github_actions=False
+2026-07-08 12:10:20 | INFO | M02 | Confirming installation:
+2026-07-08 12:10:20 | INFO | M02 |   python:       3.14.0
+2026-07-08 12:10:20 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 12:10:20 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 12:10:20 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 12:10:20 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 12:10:20 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 12:10:20 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 12:10:20 | INFO | M02 | Loading dataset: titanic
+2026-07-08 12:10:20 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 12:10:20 | INFO | M02 | Instances (rows): 891
+2026-07-08 12:10:20 | INFO | M02 | Columns:          15
+2026-07-08 12:10:20 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:10:20 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 12:10:23 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:10:23 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 12:10:23 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:10:24 | INFO | M02 | Mean absolute error: 0.20
+2026-07-08 12:10:24 | INFO | M02 | R-squared: 0.13
+2026-07-08 12:18:56 | INFO | M02 | === RUN START ===
+2026-07-08 12:18:56 | INFO | M02 | project=M02
+2026-07-08 12:18:56 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 12:18:56 | INFO | M02 | python=3.14.0
+2026-07-08 12:18:56 | INFO | M02 | os=Windows 11
+2026-07-08 12:18:56 | INFO | M02 | shell=powershell
+2026-07-08 12:18:56 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 12:18:56 | INFO | M02 | github_actions=False
+2026-07-08 12:18:56 | INFO | M02 | Confirming installation:
+2026-07-08 12:18:56 | INFO | M02 |   python:       3.14.0
+2026-07-08 12:18:56 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 12:18:56 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 12:18:56 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 12:18:56 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 12:18:56 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 12:18:56 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 12:18:56 | INFO | M02 | Loading dataset: titanic
+2026-07-08 12:18:56 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 12:18:56 | INFO | M02 | Instances (rows): 891
+2026-07-08 12:18:56 | INFO | M02 | Columns:          15
+2026-07-08 12:18:56 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:18:56 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 12:18:59 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:18:59 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 12:18:59 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:19:01 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 12:19:01 | INFO | M02 | Mean absolute error: 0.20
+2026-07-08 12:19:01 | INFO | M02 | R-squared: 0.13
+2026-07-08 12:27:44 | INFO | M02 | === RUN START ===
+2026-07-08 12:27:44 | INFO | M02 | project=M02
+2026-07-08 12:27:44 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 12:27:44 | INFO | M02 | python=3.14.0
+2026-07-08 12:27:44 | INFO | M02 | os=Windows 11
+2026-07-08 12:27:44 | INFO | M02 | shell=powershell
+2026-07-08 12:27:44 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 12:27:44 | INFO | M02 | github_actions=False
+2026-07-08 12:27:44 | INFO | M02 | Confirming installation:
+2026-07-08 12:27:44 | INFO | M02 |   python:       3.14.0
+2026-07-08 12:27:44 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 12:27:44 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 12:27:44 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 12:27:44 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 12:27:44 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 12:27:44 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 12:27:44 | INFO | M02 | Loading dataset: titanic
+2026-07-08 12:27:44 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 12:27:44 | INFO | M02 | Instances (rows): 891
+2026-07-08 12:27:44 | INFO | M02 | Columns:          15
+2026-07-08 12:27:44 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:27:44 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 12:27:47 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:27:47 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 12:27:47 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:27:49 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 12:30:12 | INFO | M02 | === RUN START ===
+2026-07-08 12:30:12 | INFO | M02 | project=M02
+2026-07-08 12:30:12 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 12:30:12 | INFO | M02 | python=3.14.0
+2026-07-08 12:30:12 | INFO | M02 | os=Windows 11
+2026-07-08 12:30:12 | INFO | M02 | shell=powershell
+2026-07-08 12:30:12 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 12:30:12 | INFO | M02 | github_actions=False
+2026-07-08 12:30:12 | INFO | M02 | Confirming installation:
+2026-07-08 12:30:12 | INFO | M02 |   python:       3.14.0
+2026-07-08 12:30:12 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 12:30:12 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 12:30:12 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 12:30:12 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 12:30:12 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 12:30:12 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 12:30:12 | INFO | M02 | Loading dataset: titanic
+2026-07-08 12:30:12 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 12:30:12 | INFO | M02 | Instances (rows): 891
+2026-07-08 12:30:12 | INFO | M02 | Columns:          15
+2026-07-08 12:30:12 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:30:12 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 12:30:15 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:30:15 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 12:30:15 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:30:17 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 12:30:51 | INFO | M02 | === RUN START ===
+2026-07-08 12:30:51 | INFO | M02 | project=M02
+2026-07-08 12:30:51 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 12:30:51 | INFO | M02 | python=3.14.0
+2026-07-08 12:30:51 | INFO | M02 | os=Windows 11
+2026-07-08 12:30:51 | INFO | M02 | shell=powershell
+2026-07-08 12:30:51 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 12:30:51 | INFO | M02 | github_actions=False
+2026-07-08 12:30:51 | INFO | M02 | Confirming installation:
+2026-07-08 12:30:51 | INFO | M02 |   python:       3.14.0
+2026-07-08 12:30:51 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 12:30:51 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 12:30:51 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 12:30:51 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 12:30:51 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 12:30:51 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 12:30:51 | INFO | M02 | Loading dataset: titanic
+2026-07-08 12:30:51 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 12:30:51 | INFO | M02 | Instances (rows): 891
+2026-07-08 12:30:51 | INFO | M02 | Columns:          15
+2026-07-08 12:30:51 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:30:51 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 12:30:54 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:30:54 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 12:30:54 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:30:56 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 12:34:38 | INFO | M02 | === RUN START ===
+2026-07-08 12:34:38 | INFO | M02 | project=M02
+2026-07-08 12:34:38 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 12:34:38 | INFO | M02 | python=3.14.0
+2026-07-08 12:34:38 | INFO | M02 | os=Windows 11
+2026-07-08 12:34:38 | INFO | M02 | shell=powershell
+2026-07-08 12:34:38 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 12:34:38 | INFO | M02 | github_actions=False
+2026-07-08 12:34:38 | INFO | M02 | Confirming installation:
+2026-07-08 12:34:38 | INFO | M02 |   python:       3.14.0
+2026-07-08 12:34:38 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 12:34:38 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 12:34:38 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 12:34:38 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 12:34:38 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 12:34:38 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 12:34:38 | INFO | M02 | Loading dataset: titanic
+2026-07-08 12:34:38 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 12:34:38 | INFO | M02 | Instances (rows): 891
+2026-07-08 12:34:38 | INFO | M02 | Columns:          15
+2026-07-08 12:34:38 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:34:38 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 12:34:40 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:34:40 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 12:34:40 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:34:42 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 12:53:35 | INFO | M02 | === RUN START ===
+2026-07-08 12:53:35 | INFO | M02 | project=M02
+2026-07-08 12:53:35 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 12:53:35 | INFO | M02 | python=3.14.0
+2026-07-08 12:53:35 | INFO | M02 | os=Windows 11
+2026-07-08 12:53:35 | INFO | M02 | shell=powershell
+2026-07-08 12:53:35 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 12:53:35 | INFO | M02 | github_actions=False
+2026-07-08 12:53:35 | INFO | M02 | Confirming installation:
+2026-07-08 12:53:35 | INFO | M02 |   python:       3.14.0
+2026-07-08 12:53:35 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 12:53:35 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 12:53:35 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 12:53:35 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 12:53:35 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 12:53:35 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 12:53:35 | INFO | M02 | Loading dataset: titanic
+2026-07-08 12:53:35 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 12:53:35 | INFO | M02 | Instances (rows): 891
+2026-07-08 12:53:35 | INFO | M02 | Columns:          15
+2026-07-08 12:53:35 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:53:35 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 12:53:38 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:53:38 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 12:53:38 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:53:40 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 12:59:02 | INFO | M02 | === RUN START ===
+2026-07-08 12:59:02 | INFO | M02 | project=M02
+2026-07-08 12:59:02 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 12:59:02 | INFO | M02 | python=3.14.0
+2026-07-08 12:59:02 | INFO | M02 | os=Windows 11
+2026-07-08 12:59:02 | INFO | M02 | shell=powershell
+2026-07-08 12:59:02 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 12:59:02 | INFO | M02 | github_actions=False
+2026-07-08 12:59:02 | INFO | M02 | Confirming installation:
+2026-07-08 12:59:02 | INFO | M02 |   python:       3.14.0
+2026-07-08 12:59:02 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 12:59:02 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 12:59:02 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 12:59:02 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 12:59:02 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 12:59:03 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 12:59:03 | INFO | M02 | Loading dataset: titanic
+2026-07-08 12:59:03 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 12:59:03 | INFO | M02 | Instances (rows): 891
+2026-07-08 12:59:03 | INFO | M02 | Columns:          15
+2026-07-08 12:59:03 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:59:03 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 12:59:05 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:59:05 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 12:59:05 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 12:59:07 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 13:03:09 | INFO | M02 | === RUN START ===
+2026-07-08 13:03:09 | INFO | M02 | project=M02
+2026-07-08 13:03:09 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 13:03:09 | INFO | M02 | python=3.14.0
+2026-07-08 13:03:09 | INFO | M02 | os=Windows 11
+2026-07-08 13:03:09 | INFO | M02 | shell=powershell
+2026-07-08 13:03:09 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 13:03:09 | INFO | M02 | github_actions=False
+2026-07-08 13:03:09 | INFO | M02 | Confirming installation:
+2026-07-08 13:03:09 | INFO | M02 |   python:       3.14.0
+2026-07-08 13:03:09 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 13:03:09 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 13:03:09 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 13:03:09 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 13:03:09 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 13:03:09 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 13:03:09 | INFO | M02 | Loading dataset: titanic
+2026-07-08 13:03:09 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 13:03:09 | INFO | M02 | Instances (rows): 891
+2026-07-08 13:03:09 | INFO | M02 | Columns:          15
+2026-07-08 13:03:09 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:03:09 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 13:03:12 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:03:12 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 13:03:12 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:03:14 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 13:06:44 | INFO | M02 | === RUN START ===
+2026-07-08 13:06:44 | INFO | M02 | project=M02
+2026-07-08 13:06:44 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 13:06:44 | INFO | M02 | python=3.14.0
+2026-07-08 13:06:44 | INFO | M02 | os=Windows 11
+2026-07-08 13:06:44 | INFO | M02 | shell=powershell
+2026-07-08 13:06:44 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 13:06:44 | INFO | M02 | github_actions=False
+2026-07-08 13:06:44 | INFO | M02 | Confirming installation:
+2026-07-08 13:06:44 | INFO | M02 |   python:       3.14.0
+2026-07-08 13:06:44 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 13:06:44 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 13:06:44 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 13:06:44 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 13:06:44 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 13:06:44 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 13:06:44 | INFO | M02 | Loading dataset: titanic
+2026-07-08 13:06:44 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 13:06:44 | INFO | M02 | Instances (rows): 891
+2026-07-08 13:06:44 | INFO | M02 | Columns:          15
+2026-07-08 13:06:44 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:06:44 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 13:06:46 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:06:46 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 13:06:46 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:06:48 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 13:16:42 | INFO | M02 | === RUN START ===
+2026-07-08 13:16:42 | INFO | M02 | project=M02
+2026-07-08 13:16:42 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 13:16:42 | INFO | M02 | python=3.14.0
+2026-07-08 13:16:42 | INFO | M02 | os=Windows 11
+2026-07-08 13:16:42 | INFO | M02 | shell=powershell
+2026-07-08 13:16:42 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 13:16:42 | INFO | M02 | github_actions=False
+2026-07-08 13:16:42 | INFO | M02 | Confirming installation:
+2026-07-08 13:16:42 | INFO | M02 |   python:       3.14.0
+2026-07-08 13:16:42 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 13:16:42 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 13:16:42 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 13:16:42 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 13:16:42 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 13:16:42 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 13:16:42 | INFO | M02 | Loading dataset: titanic
+2026-07-08 13:16:42 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 13:16:42 | INFO | M02 | Instances (rows): 891
+2026-07-08 13:16:42 | INFO | M02 | Columns:          15
+2026-07-08 13:16:42 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:16:42 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 13:16:44 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:16:44 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 13:16:44 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:16:46 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 13:18:32 | INFO | M02 | === RUN START ===
+2026-07-08 13:18:32 | INFO | M02 | project=M02
+2026-07-08 13:18:32 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 13:18:32 | INFO | M02 | python=3.14.0
+2026-07-08 13:18:32 | INFO | M02 | os=Windows 11
+2026-07-08 13:18:32 | INFO | M02 | shell=powershell
+2026-07-08 13:18:32 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 13:18:32 | INFO | M02 | github_actions=False
+2026-07-08 13:18:32 | INFO | M02 | Confirming installation:
+2026-07-08 13:18:32 | INFO | M02 |   python:       3.14.0
+2026-07-08 13:18:32 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 13:18:32 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 13:18:32 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 13:18:32 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 13:18:32 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 13:18:32 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 13:18:32 | INFO | M02 | Loading dataset: titanic
+2026-07-08 13:18:32 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 13:18:32 | INFO | M02 | Instances (rows): 891
+2026-07-08 13:18:32 | INFO | M02 | Columns:          15
+2026-07-08 13:18:32 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:18:32 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 13:18:35 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:18:35 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 13:18:35 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:18:37 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 13:18:48 | INFO | M02 | === RUN START ===
+2026-07-08 13:18:48 | INFO | M02 | project=M02
+2026-07-08 13:18:48 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 13:18:48 | INFO | M02 | python=3.14.0
+2026-07-08 13:18:48 | INFO | M02 | os=Windows 11
+2026-07-08 13:18:48 | INFO | M02 | shell=powershell
+2026-07-08 13:18:48 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 13:18:48 | INFO | M02 | github_actions=False
+2026-07-08 13:18:48 | INFO | M02 | Confirming installation:
+2026-07-08 13:18:48 | INFO | M02 |   python:       3.14.0
+2026-07-08 13:18:48 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 13:18:48 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 13:18:48 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 13:18:48 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 13:18:49 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 13:18:49 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 13:18:49 | INFO | M02 | Loading dataset: titanic
+2026-07-08 13:18:49 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 13:18:49 | INFO | M02 | Instances (rows): 891
+2026-07-08 13:18:49 | INFO | M02 | Columns:          15
+2026-07-08 13:18:49 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:18:49 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 13:18:52 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:18:52 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 13:18:52 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:18:54 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 13:21:41 | INFO | M02 | === RUN START ===
+2026-07-08 13:21:41 | INFO | M02 | project=M02
+2026-07-08 13:21:41 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 13:21:41 | INFO | M02 | python=3.14.0
+2026-07-08 13:21:41 | INFO | M02 | os=Windows 11
+2026-07-08 13:21:41 | INFO | M02 | shell=powershell
+2026-07-08 13:21:41 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 13:21:41 | INFO | M02 | github_actions=False
+2026-07-08 13:21:41 | INFO | M02 | Confirming installation:
+2026-07-08 13:21:41 | INFO | M02 |   python:       3.14.0
+2026-07-08 13:21:41 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 13:21:41 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 13:21:41 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 13:21:41 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 13:21:41 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 13:21:41 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 13:21:41 | INFO | M02 | Loading dataset: titanic
+2026-07-08 13:21:41 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 13:21:42 | INFO | M02 | Instances (rows): 891
+2026-07-08 13:21:42 | INFO | M02 | Columns:          15
+2026-07-08 13:21:42 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:21:42 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 13:21:44 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:21:44 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 13:21:44 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:21:46 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 13:22:22 | INFO | M02 | === RUN START ===
+2026-07-08 13:22:22 | INFO | M02 | project=M02
+2026-07-08 13:22:22 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 13:22:22 | INFO | M02 | python=3.14.0
+2026-07-08 13:22:22 | INFO | M02 | os=Windows 11
+2026-07-08 13:22:22 | INFO | M02 | shell=powershell
+2026-07-08 13:22:22 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 13:22:22 | INFO | M02 | github_actions=False
+2026-07-08 13:22:22 | INFO | M02 | Confirming installation:
+2026-07-08 13:22:22 | INFO | M02 |   python:       3.14.0
+2026-07-08 13:22:22 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 13:22:22 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 13:22:22 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 13:22:22 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 13:22:22 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 13:22:22 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 13:22:22 | INFO | M02 | Loading dataset: titanic
+2026-07-08 13:22:22 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 13:22:22 | INFO | M02 | Instances (rows): 891
+2026-07-08 13:22:22 | INFO | M02 | Columns:          15
+2026-07-08 13:22:22 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:22:22 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 13:22:25 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:22:25 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 13:22:25 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:22:27 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 13:22:39 | INFO | M02 | === RUN START ===
+2026-07-08 13:22:39 | INFO | M02 | project=M02
+2026-07-08 13:22:39 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 13:22:39 | INFO | M02 | python=3.14.0
+2026-07-08 13:22:39 | INFO | M02 | os=Windows 11
+2026-07-08 13:22:39 | INFO | M02 | shell=powershell
+2026-07-08 13:22:39 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 13:22:39 | INFO | M02 | github_actions=False
+2026-07-08 13:22:39 | INFO | M02 | Confirming installation:
+2026-07-08 13:22:39 | INFO | M02 |   python:       3.14.0
+2026-07-08 13:22:39 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 13:22:39 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 13:22:39 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 13:22:39 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 13:22:39 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 13:22:39 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 13:22:39 | INFO | M02 | Loading dataset: titanic
+2026-07-08 13:22:39 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 13:22:39 | INFO | M02 | Instances (rows): 891
+2026-07-08 13:22:39 | INFO | M02 | Columns:          15
+2026-07-08 13:22:39 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:22:39 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 13:22:42 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:22:42 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 13:22:42 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:22:43 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 13:23:08 | INFO | M02 | === RUN START ===
+2026-07-08 13:23:08 | INFO | M02 | project=M02
+2026-07-08 13:23:08 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 13:23:08 | INFO | M02 | python=3.14.0
+2026-07-08 13:23:08 | INFO | M02 | os=Windows 11
+2026-07-08 13:23:08 | INFO | M02 | shell=powershell
+2026-07-08 13:23:08 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 13:23:08 | INFO | M02 | github_actions=False
+2026-07-08 13:23:08 | INFO | M02 | Confirming installation:
+2026-07-08 13:23:08 | INFO | M02 |   python:       3.14.0
+2026-07-08 13:23:08 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 13:23:08 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 13:23:08 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 13:23:08 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 13:23:08 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 13:23:08 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 13:23:08 | INFO | M02 | Loading dataset: titanic
+2026-07-08 13:23:08 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 13:23:08 | INFO | M02 | Instances (rows): 891
+2026-07-08 13:23:08 | INFO | M02 | Columns:          15
+2026-07-08 13:23:08 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:23:08 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 13:23:11 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:23:11 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 13:23:11 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:23:13 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 13:26:52 | INFO | M02 | === RUN START ===
+2026-07-08 13:26:52 | INFO | M02 | project=M02
+2026-07-08 13:26:52 | INFO | M02 | repo_dir=ml-01-intro
+2026-07-08 13:26:52 | INFO | M02 | python=3.14.0
+2026-07-08 13:26:52 | INFO | M02 | os=Windows 11
+2026-07-08 13:26:52 | INFO | M02 | shell=powershell
+2026-07-08 13:26:52 | INFO | M02 | cwd=notebooks\project02
+2026-07-08 13:26:52 | INFO | M02 | github_actions=False
+2026-07-08 13:26:52 | INFO | M02 | Confirming installation:
+2026-07-08 13:26:52 | INFO | M02 |   python:       3.14.0
+2026-07-08 13:26:52 | INFO | M02 |   pandas:       3.0.3
+2026-07-08 13:26:52 | INFO | M02 |   numpy:        2.5.0
+2026-07-08 13:26:52 | INFO | M02 |   scikit-learn: 1.9.0
+2026-07-08 13:26:52 | INFO | M02 |   seaborn:      0.13.2
+2026-07-08 13:26:52 | INFO | M02 |   matplotlib:   3.11.0
+2026-07-08 13:26:52 | INFO | M02 | Built-in Seaborn datasets: ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+2026-07-08 13:26:52 | INFO | M02 | Loading dataset: titanic
+2026-07-08 13:26:52 | INFO | M02 | Loaded: 891 rows (instances), 15 columns
+2026-07-08 13:26:52 | INFO | M02 | Instances (rows): 891
+2026-07-08 13:26:52 | INFO | M02 | Columns:          15
+2026-07-08 13:26:52 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:26:52 | INFO | M02 | Missing values across all columns: 869
+2026-07-08 13:26:55 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:26:55 | INFO | M02 | Filled missing values for 'age' and 'embark_town' columns.
+2026-07-08 13:26:55 | INFO | M02 | Missing values by column:
+survived         0
+pclass           0
+sex              0
+age              0
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      0
+alive            0
+alone            0
+dtype: int64
+2026-07-08 13:26:57 | INFO | M02 | Model Accuracy: 79.89%
+2026-07-08 13:27:56 | INFO | ML | === RUN START ===
+2026-07-08 13:27:56 | INFO | ML | project=ML
+2026-07-08 13:27:56 | INFO | ML | repo_dir=ml-01-intro
+2026-07-08 13:27:56 | INFO | ML | python=3.14.0
+2026-07-08 13:27:56 | INFO | ML | os=Windows 11
+2026-07-08 13:27:56 | INFO | ML | shell=powershell
+2026-07-08 13:27:56 | INFO | ML | cwd=.
+2026-07-08 13:27:56 | INFO | ML | github_actions=False
+2026-07-08 13:28:54 | INFO | ML | === RUN START ===
+2026-07-08 13:28:54 | INFO | ML | project=ML
+2026-07-08 13:28:54 | INFO | ML | repo_dir=ml-01-intro
+2026-07-08 13:28:54 | INFO | ML | python=3.14.0
+2026-07-08 13:28:54 | INFO | ML | os=Windows 11
+2026-07-08 13:28:54 | INFO | ML | shell=powershell
+2026-07-08 13:28:54 | INFO | ML | cwd=.
+2026-07-08 13:28:54 | INFO | ML | github_actions=False
