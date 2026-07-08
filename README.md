@@ -32,6 +32,7 @@ May be better characterized as a category / discrete variable.
 Links:
 
 - [ml_01_case.ipynb](notebooks/ml_01_case.ipynb)
+# Check Out My Notebook! [Notebook](https://github.com/ajaneh/ml-01-intro/blob/main/notebooks/ml_01_alex.ipynb)
 
 
 ## Command Reference
@@ -90,27 +91,6 @@ git push -u origin main
 
 ## Findings and Visuals
 
-Take screenshots of your charts and provide them here with a discussion.
-In Markdown, display a figure by using:
-an exclamation mark immediately followed by square brackets containing a useful caption
-immediately followed by parentheses containing the relative path to your figure.
-Note: When you start typing the path with a dot (.) for "here, in this directory",
-the IDE may help complete the path.
-
-In your custom project, follow this example, but
-
-- your figures and narrative should reflect your work,
-- this `README.md` should include your commands, process, and visuals, and
-- `docs/index.md` should include your narrative.
-
-Remove unnecessary instructional comments in your custom files.
-
-These are from the example app used to test the .venv/.
-If possible, replace these to present interesting results from your custom project:
-
-![Provide a Useful Caption](./docs/images/Figure_1.png)
-
-![Provide a Useful Caption](./docs/images/Figure_2.png)
 
 ## Project Documentation
 
