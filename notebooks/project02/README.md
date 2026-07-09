@@ -1,6 +1,8 @@
 
 # Project 2
+
 [Project 2 Notebook](ml_02_alex.ipynb)
+
 ## Project Overview
 The goal of this project was to predict Survival on the Titanic with LogisticRegression
 
